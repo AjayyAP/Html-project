@@ -1,0 +1,189 @@
+@media (max-width: 1199.5px) {
+
+    .common-card {
+        padding: 1.0714rem;
+    }
+
+    .hero-badges .badge {
+        font-size: 1rem;
+    }
+}
+
+
+
+@media (max-width: 991px) {
+
+    .wrapper {
+        padding: 3.125rem 0;
+    }
+
+    .banner-text {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .banner-title {
+        font-size: 2.5rem;
+        line-height: 2.8rem;
+    }
+
+    .banner-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .banner-desc {
+        font-size: 0.95rem;
+        line-height: 1.5rem;
+    }
+
+    .main-btn {
+        font-size: 0.875rem;
+    }
+
+    h1 {
+        font-size: 2.8125rem;
+        margin-bottom: 0.625rem;
+    }
+
+    h2 {
+        font-size: 1.875rem;
+    }
+
+    h3 {
+        font-size: 1.5625rem;
+    }
+
+    h4,
+    h5 {
+        font-size: 1.25rem;
+    }
+
+    p {
+        font-size: 0.875rem;
+        line-height: 1.35rem;
+    }
+
+    .header-scrolled {
+        height: auto;
+    }
+
+    .header-wrapper .menu-navbar-nav {
+        text-align: center;
+    }
+
+    .header-wrapper .nav-item .nav-link {
+        margin-top: 0.9375rem;
+    }
+
+    .about-wrapper img {
+        width: 100%;
+    }
+
+    .services-wrapper .card {
+        padding: 1.875rem 0.875rem;
+    }
+}
+
+
+
+
+@media (max-width: 767.5px) {
+
+    .banner-title {
+        font-size: 2.2rem;
+        line-height: 2.4rem;
+        text-align: center;
+    }
+
+    .banner-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .banner-desc {
+        font-size: 0.9rem;
+        line-height: 1.4rem;
+        text-align: center;
+    }
+
+    .banner-buttons {
+        justify-content: center;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        line-height: 2.5rem;
+    }
+
+    h2 {
+        font-size: 1.75rem;
+        line-height: 2.5rem;
+    }
+
+    h5 {
+        font-size: 1.25rem;
+    }
+
+    .promo-wrapper .card {
+        flex-direction: column;
+    }
+
+    .services-wrapper .card {
+        text-align: center;
+    }
+
+    .footer-wrapper .col-md-4 {
+        padding: 0 1.875rem;
+    }
+}
+
+
+
+@media (max-width: 575px) {
+
+    .banner-title {
+        font-size: 1.9rem !important;
+        line-height: 2.2rem !important;
+        font-weight: 700;
+    }
+
+    .banner-subtitle {
+        font-size: 1rem;
+    }
+
+    .banner-desc {
+        font-size: 0.85rem;
+    }
+
+    .banner-buttons .main-btn {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.8rem;
+        margin-bottom: 0.6rem;
+    }
+
+    .banner-image-box img {
+        width: 85%;
+    }
+}
+
+
+
+@media (max-width: 404px) {
+
+    .banner-title {
+        font-size: 1.7rem !important;
+        line-height: 2rem !important;
+    }
+
+    .banner-wrapper .vertical-text {
+        display: none;
+    }
+
+    .about-wrapper .about-animate {
+        width: 6.875rem;
+    }
+
+    .promo-wrapper .promo-image {
+        margin-top: 2.1429rem;
+    }
+}
